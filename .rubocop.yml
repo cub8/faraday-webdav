@@ -1,0 +1,11 @@
+inherit_gem:
+  rubocop-espago: rubocop.yml
+
+AllCops:
+  TargetRubyVersion: 3.3
+
+Bundler/GemComment:
+  Enabled: false
+
+Style/Documentation:
+  Enabled: false
